@@ -1,0 +1,7 @@
+si13-data.json
+Learning Progress - SI13.docx
+link.txt
+__pycache__/
+*.py[cod]
+.vercel/
+.env*
